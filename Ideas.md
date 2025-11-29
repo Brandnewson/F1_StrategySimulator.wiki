@@ -1,0 +1,3 @@
+- Possibly incorporate some sort of live LLM bot, vs off-policy, vs on-policy models.
+- Back the cornering overtaking probability/difficulty with fastF1 API data 
+- Take note of Ruth Buscombe's "The Race Strategy Society" email newsletter and maybe have some incorporation of the info she put in there
